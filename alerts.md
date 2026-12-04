@@ -2,7 +2,7 @@
 
 # Daily candles
 
-## Triggered on daily (207)
+## Triggered on daily (208)
 Divergence confirmed and price has cleared the resistance.
 
 - **HDFCBANK** (HDFC Bank Ltd., Nifty Bank, also weekly) at Rs 862.0 -- broke 741.36, RSI 67.8, stop 712.38, qty 69
@@ -20,7 +20,7 @@ Divergence confirmed and price has cleared the resistance.
 - **ITC** (ITC Ltd., Nifty 50, also weekly) at Rs 299.0 -- broke 272.97, RSI 58.3, stop 263.23, qty 205
 - **POWERINDIA** (Hitachi Energy India Ltd., Nifty Next 50) at Rs 32,700.0 -- broke 32,545.0, RSI 62.0, stop 30,768.45, qty 1
 - **HAL** (Hindustan Aeronautics Ltd., Nifty Next 50) at Rs 5,470.0 -- broke 5,508.5, RSI 74.2, stop 4,898.0, qty 8
-- **EICHERMOT** (Eicher Motors Ltd., Nifty 50, also weekly) at Rs 8,172.0 -- broke 8,178.33, RSI 64.2, stop 7,839.53, qty 3
+- **EICHERMOT** (Eicher Motors Ltd., Nifty 50, also weekly) at Rs 8,172.0 -- broke 8,178.33, RSI 64.2, stop 6,860.74, qty 1
 - **APOLLO** (Apollo Micro Systems Ltd., Microcap 250) at Rs 454.8 -- broke 472.25, RSI 58.4, stop 356.33, qty 24
 - **APOLLOHOSP** (Apollo Hospitals Enterprise Ltd., Nifty 50, also weekly) at Rs 9,384.0 -- broke 7,849.9, RSI 70.2, stop 7,540.28, qty 6
 - **ANGELONE** (Angel One Ltd., Smallcap 50) at Rs 393.5 -- broke 396.95, RSI 74.9, stop 327.65, qty 38
@@ -35,7 +35,7 @@ Divergence confirmed and price has cleared the resistance.
 - **IDEA** (Vodafone Idea Ltd., Nifty Next 50, also weekly) at Rs 11.9 -- broke 12.64, RSI 44.5, stop 11.5, qty 9090
 - **MAXHEALTH** (Max Healthcare Institute Ltd., Nifty 50) at Rs 1,110.0 -- broke 1,111.78, RSI 71.7, stop 1,006.2, qty 19
 - **MOTHERSON** (Samvardhana Motherson International Ltd., Nifty Next 50) at Rs 167.2 -- broke 163.62, RSI 53.7, stop 155.01, qty 232
-- _...and 177 more -- see the dashboard._
+- _...and 178 more -- see the dashboard._
 
 ## Armed on daily, within 20% of the trigger (439)
 Closest to the resistance break first.
@@ -74,22 +74,22 @@ Closest to the resistance break first.
 
 _39 more armed on daily sit further than 20% below their resistance._
 
-# Weekly candles — the current weekly candle is still forming, so these can change
+# Weekly candles
 
-## Triggered on weekly (169)
+## Triggered on weekly (170)
 Divergence confirmed and price has cleared the resistance.
 
-- **HDFCBANK** (HDFC Bank Ltd., Nifty Bank, also daily) at Rs 862.0 -- broke 803.42, RSI 66.0, stop 716.87, qty 19
+- **HDFCBANK** (HDFC Bank Ltd., Nifty Bank, also daily) at Rs 862.0 -- broke 803.42, RSI 66.0, stop 716.8, qty 19
 - **ICICIBANK** (ICICI Bank Ltd., Nifty Bank) at Rs 1,643.0 -- broke 1,685.1, RSI 72.1, stop 1,169.98, qty 6
-- **RELIANCE** (Reliance Industries Ltd., Nifty 50, also daily) at Rs 1,335.7 -- broke 1,292.44, RSI 53.9, stop 1,200.24, qty 21
+- **RELIANCE** (Reliance Industries Ltd., Nifty 50, also daily) at Rs 1,335.7 -- broke 1,292.44, RSI 53.9, stop 1,199.39, qty 21
 - **BHARTIARTL** (Bharti Airtel Ltd., Nifty 50, also daily) at Rs 2,053.9 -- broke 2,174.5, RSI 57.5, stop 1,702.36, qty 6
-- **AXISBANK** (Axis Bank Ltd., Nifty Bank, also daily) at Rs 1,407.5 -- broke 1,212.53, RSI 60.9, stop 1,134.09, qty 7
-- **MCX** (Multi Commodity Exchange of India Ltd., Midcap Select) at Rs 4,070.0 -- broke 4,100.7, RSI 71.4, stop 2,507.54, qty 2
-- **ITC** (ITC Ltd., Nifty 50, also daily) at Rs 299.0 -- broke 289.77, RSI 57.7, stop 270.62, qty 104
+- **AXISBANK** (Axis Bank Ltd., Nifty Bank, also daily) at Rs 1,407.5 -- broke 1,212.53, RSI 60.9, stop 1,133.36, qty 7
+- **MCX** (Multi Commodity Exchange of India Ltd., Midcap Select) at Rs 4,070.0 -- broke 4,120.0, RSI 71.4, stop 2,507.54, qty 2
+- **ITC** (ITC Ltd., Nifty 50, also daily) at Rs 299.0 -- broke 289.77, RSI 57.7, stop 270.6, qty 104
 - **HAL** (Hindustan Aeronautics Ltd., Nifty Next 50) at Rs 5,470.0 -- broke 5,674.75, RSI 67.3, stop 4,480.08, qty 2
 - **EICHERMOT** (Eicher Motors Ltd., Nifty 50, also daily) at Rs 8,172.0 -- broke 8,197.5, RSI 62.1, stop 6,670.74, qty 1
 - **APOLLO** (Apollo Micro Systems Ltd., Microcap 250) at Rs 454.8 -- broke 466.5, RSI 59.2, stop 361.4, qty 25
-- **APOLLOHOSP** (Apollo Hospitals Enterprise Ltd., Nifty 50, also daily) at Rs 9,384.0 -- broke 9,410.0, RSI 65.3, stop 7,254.44, qty 1
+- **APOLLOHOSP** (Apollo Hospitals Enterprise Ltd., Nifty 50, also daily) at Rs 9,384.0 -- broke 9,412.5, RSI 65.3, stop 7,253.93, qty 1
 - **ANGELONE** (Angel One Ltd., Smallcap 50) at Rs 393.5 -- broke 396.95, RSI 71.0, stop 187.03, qty 14
 - **BEL** (Bharat Electronics Ltd., Nifty 50, also daily) at Rs 424.2 -- broke 434.0, RSI 58.9, stop 387.77, qty 69
 - **INDHOTEL** (Indian Hotels Co. Ltd., Midcap Select, also daily) at Rs 901.9 -- broke 755.7, RSI 73.9, stop 672.42, qty 10
@@ -98,18 +98,18 @@ Divergence confirmed and price has cleared the resistance.
 - **CGPOWER** (CG Power and Industrial Solutions Ltd., Nifty Next 50, also daily) at Rs 828.45 -- broke 874.7, RSI 49.0, stop 628.47, qty 11
 - **GREAVESCOT** (Greaves Cotton Ltd., Microcap 250, also daily) at Rs 347.8 -- broke 366.2, RSI 76.6, stop 164.15, qty 17
 - **ENRIN** (Siemens Energy India Ltd., Nifty Next 50, also daily) at Rs 3,418.0 -- broke 3,625.0, RSI 56.2, stop 2,895.5, qty 5
-- **AUROPHARMA** (Aurobindo Pharma Ltd., Midcap Select) at Rs 1,878.4 -- broke 1,880.0, RSI 69.9, stop 1,527.83, qty 9
+- **AUROPHARMA** (Aurobindo Pharma Ltd., Midcap Select) at Rs 1,878.4 -- broke 1,902.6, RSI 69.9, stop 1,528.34, qty 9
 - **URBANCO** (Urban Company Ltd., Smallcap 100, also daily) at Rs 195.89 -- broke 201.18, RSI 68.1, stop 122.41, qty 28
 - **BEML** (BEML Ltd., Smallcap 100, also daily) at Rs 2,374.0 -- broke 2,437.4, RSI 67.3, stop 1,760.25, qty 3
 - **BOSCHLTD** (Bosch Ltd., Nifty Next 50, also daily) at Rs 53,415.0 -- broke 54,390.0, RSI 68.1, stop 42,675.0, qty 0
 - **MAHABANK** (Bank of Maharashtra, Midcap 100, also daily) at Rs 97.67 -- broke 101.42, RSI 65.3, stop 78.42, qty 220
-- **WELCORP** (Welspun Corp Ltd., Smallcap 50, also daily) at Rs 2,385.9 -- broke 733.2, RSI 62.4, stop 406.6, qty 6
+- **WELCORP** (Welspun Corp Ltd., Smallcap 50, also daily) at Rs 2,385.9 -- broke 733.2, RSI 62.4, stop 405.53, qty 6
 - **UNOMINDA** (UNO Minda Ltd., Midcap 150, also daily) at Rs 1,430.0 -- broke 1,446.3, RSI 65.2, stop 985.85, qty 6
 - **ITCHOTELS** (ITC Hotels Ltd., Midcap 150) at Rs 198.74 -- broke 213.3, RSI 67.9, stop 145.68, qty 47
-- **HDFCLIFE** (HDFC Life Insurance Company Ltd., Nifty 50, also daily) at Rs 574.4 -- broke 561.94, RSI 50.6, stop 511.06, qty 39
+- **HDFCLIFE** (HDFC Life Insurance Company Ltd., Nifty 50, also daily) at Rs 574.4 -- broke 561.94, RSI 50.6, stop 511.0, qty 39
 - **WOCKPHARMA** (Wockhardt Ltd., Smallcap 50, also daily) at Rs 2,381.3 -- broke 2,391.15, RSI 66.4, stop 1,723.32, qty 3
 - **LICHSGFIN** (LIC Housing Finance Ltd., Midcap 100, also daily) at Rs 594.25 -- broke 635.95, RSI 58.3, stop 475.55, qty 19
-- _...and 139 more -- see the dashboard._
+- _...and 140 more -- see the dashboard._
 
 ## Armed on weekly, within 20% of the trigger (346)
 Closest to the resistance break first.
@@ -124,18 +124,19 @@ Closest to the resistance break first.
 - **VESUVIUS** (Microcap 250) at Rs 367.95 -- needs 0.26% to clear 368.91 (RSI 34.1)
 - **STAR** (Microcap 250, also daily) at Rs 970.6 -- needs 0.28% to clear 973.35 (RSI 43.3)
 - **LODHA** (Midcap 100, also daily) at Rs 1,245.0 -- needs 0.32% to clear 1,248.97 (RSI 59.5)
-- **RALLIS** (Microcap 250, also daily) at Rs 183.87 -- needs 0.37% to clear 184.55 (RSI 30.2)
-- **CENTRALBK** (Smallcap 250) at Rs 32.46 -- needs 0.37% to clear 32.58 (RSI 51.9)
+- **MAPMYINDIA** (Microcap 250) at Rs 797.45 -- needs 0.32% to clear 800.0 (RSI 38.7)
+- **BIRET** (Smallcap 250) at Rs 312.39 -- needs 0.56% to clear 314.14 (RSI 38.3)
 - **SBIN** (Nifty Bank, also daily) at Rs 1,116.0 -- needs 0.6% to clear 1,122.72 (RSI 61.5)
 - **SCHNEIDER** (Smallcap 250) at Rs 1,127.9 -- needs 0.62% to clear 1,134.9 (RSI 48.3)
 - **CRISIL** (Midcap 150, also daily) at Rs 3,967.4 -- needs 0.63% to clear 3,992.46 (RSI 38.0)
 - **ASTRAL** (Midcap 100, also daily) at Rs 1,262.0 -- needs 0.69% to clear 1,270.74 (RSI 35.9)
 - **VTL** (Smallcap 250, also daily) at Rs 531.0 -- needs 0.74% to clear 534.95 (RSI 45.4)
 - **BBOX** (Smallcap 250) at Rs 944.35 -- needs 0.81% to clear 952.0 (RSI 61.3)
+- **RALLIS** (Microcap 250, also daily) at Rs 183.87 -- needs 0.82% to clear 185.37 (RSI 30.2)
 - **MASTEK** (Microcap 250, also daily) at Rs 1,456.2 -- needs 0.87% to clear 1,468.93 (RSI 41.7)
 - **CIPLA** (Nifty 50, also daily) at Rs 1,464.0 -- needs 0.91% to clear 1,477.29 (RSI 59.8)
 - **IDBI** (Smallcap 100) at Rs 75.31 -- needs 1.02% to clear 76.08 (RSI 40.6)
-- **BAJFINANCE** (Nifty 50, also daily) at Rs 1,091.1 -- needs 1.04% to clear 1,102.5 (RSI 57.5)
+- **BAJFINANCE** (Nifty 50) at Rs 1,091.1 -- needs 1.04% to clear 1,102.5 (RSI 57.5)
 - **BLUEJET** (Microcap 250, also daily) at Rs 534.95 -- needs 1.31% to clear 541.95 (RSI 50.6)
 - **SCHAEFFLER** (Midcap 150, also daily) at Rs 3,700.4 -- needs 1.32% to clear 3,749.23 (RSI 44.6)
 - **ONGC** (Nifty 50, also daily) at Rs 223.44 -- needs 1.42% to clear 226.62 (RSI 39.0)
@@ -143,7 +144,6 @@ Closest to the resistance break first.
 - **VMART** (Microcap 250, also daily) at Rs 812.45 -- needs 1.81% to clear 827.12 (RSI 57.5)
 - **POWERICA** (Microcap 250) at Rs 481.9 -- needs 1.82% to clear 490.65 (RSI 47.5)
 - **ELGIEQUIP** (Smallcap 250, also daily) at Rs 564.0 -- needs 1.83% to clear 574.31 (RSI 49.0)
-- **FEDFINA** (Microcap 250, also daily) at Rs 130.31 -- needs 1.83% to clear 132.7 (RSI 38.6)
 - _...and 316 more within 20%._
 
 _124 more armed on weekly sit further than 20% below their resistance._
