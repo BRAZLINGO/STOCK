@@ -8,36 +8,36 @@ Divergence confirmed and price has cleared the resistance.
 - **RELIANCE** (Reliance Industries Ltd., Nifty 50, also weekly) at Rs 1,246.0 -- broke 1,319.42, RSI 33.4, stop 1,145.36, qty 22
 - **BSE** (BSE Ltd., Nifty 50) at Rs 4,317.1 -- broke 4,446.8, RSI 67.2, stop 3,160.64, qty 1
 - **SWIGGY** (Swiggy Ltd., Midcap Select, also weekly) at Rs 213.0 -- broke 198.65, RSI 58.6, stop 180.94, qty 112
-- **AXISBANK** (Axis Bank Ltd., Nifty Bank, also weekly) at Rs 1,405.4 -- broke 1,303.95, RSI 51.7, stop 1,347.96, qty 16
+- **AXISBANK** (Axis Bank Ltd., Nifty Bank, also weekly) at Rs 1,405.4 -- broke 1,303.95, RSI 51.7, stop 1,374.08, qty 20
 - **MCX** (Multi Commodity Exchange of India Ltd., Midcap Select) at Rs 4,140.5 -- broke 4,178.9, RSI 63.6, stop 2,950.41, qty 2
 - **GROWW** (Billionbrains Garage Ventures Ltd., Midcap 100) at Rs 246.12 -- broke 247.0, RSI 71.8, stop 212.93, qty 66
-- **LT** (Larsen & Toubro Ltd., Nifty 50, also weekly) at Rs 4,324.8 -- broke 4,440.0, RSI 69.7, stop 4,061.79, qty 7
 - **KALYANKJIL** (Kalyan Jewellers India Ltd., Midcap 100, also weekly) at Rs 725.8 -- broke 727.52, RSI 65.1, stop 609.31, qty 16
+- **LT** (Larsen & Toubro Ltd., Nifty 50, also weekly) at Rs 4,324.8 -- broke 4,440.0, RSI 69.7, stop 4,061.79, qty 7
 - **MEESHO** (Meesho Ltd., Midcap 100) at Rs 269.65 -- broke 278.45, RSI 62.0, stop 256.3, qty 246
 - **CUPID** (Cupid Ltd., Smallcap 100) at Rs 442.85 -- broke 475.0, RSI 61.0, stop 297.37, qty 20
-- **TRENT** (Trent Ltd., Nifty 50) at Rs 3,195.9 -- broke 2,872.25, RSI 48.9, stop 3,126.02, qty 5
 - **DATAPATTNS** (Data Patterns (India) Ltd., Smallcap 100) at Rs 5,095.0 -- broke 4,986.95, RSI 72.0, stop 3,989.37, qty 1
 - **ADANIPORTS** (Adani Ports and Special Economic Zone Ltd., Nifty 50, also weekly) at Rs 1,825.4 -- broke 1,849.2, RSI 38.6, stop 1,800.59, qty 11
+- **TRENT** (Trent Ltd., Nifty 50) at Rs 3,195.9 -- broke 2,872.25, RSI 48.9, stop 3,130.41, qty 5
 - **HEROMOTOCO** (Hero MotoCorp Ltd., Midcap Select, also weekly) at Rs 5,338.0 -- broke 5,854.33, RSI 47.5, stop 5,220.0, qty 16
 - **LENSKART** (Lenskart Solutions Ltd., Midcap 100) at Rs 729.3 -- broke 757.75, RSI 57.3, stop 610.47, qty 17
-- **EICHERMOT** (Eicher Motors Ltd., Nifty 50, also weekly) at Rs 8,411.0 -- broke 8,525.0, RSI 66.3, stop 7,840.01, qty 3
-- **ANGELONE** (Angel One Ltd., Smallcap 50) at Rs 402.7 -- broke 410.85, RSI 68.2, stop 327.75, qty 27
-- **APOLLOHOSP** (Apollo Hospitals Enterprise Ltd., Nifty 50, also weekly) at Rs 9,628.0 -- broke 9,720.0, RSI 71.9, stop 8,930.41, qty 3
+- **EICHERMOT** (Eicher Motors Ltd., Nifty 50, also weekly) at Rs 8,411.0 -- broke 8,525.0, RSI 66.3, stop 7,840.85, qty 3
+- **ANGELONE** (Angel One Ltd., Smallcap 50) at Rs 402.7 -- broke 410.85, RSI 68.2, stop 371.34, qty 67
 - **HEGAM** (HEG Advanced Materials Ltd., Smallcap 250, also weekly) at Rs 362.1 -- broke 751.45, RSI 63.0, stop 329.7, qty 38
+- **APOLLOHOSP** (Apollo Hospitals Enterprise Ltd., Nifty 50, also weekly) at Rs 9,628.0 -- broke 9,720.0, RSI 71.9, stop 8,930.41, qty 3
 - **INDUSINDBK** (IndusInd Bank Ltd., Nifty Bank, also weekly) at Rs 1,015.45 -- broke 1,024.1, RSI 65.1, stop 888.24, qty 16
 - **PARAS** (Paras Defence and Space Technologies Ltd., Microcap 250, also weekly) at Rs 1,487.4 -- broke 1,346.67, RSI 58.8, stop 1,415.94, qty 8
 - **BHEL** (Bharat Heavy Electricals Ltd., Midcap Select) at Rs 454.75 -- broke 464.0, RSI 62.9, stop 418.21, qty 58
 - **CANBK** (Canara Bank, Nifty Bank, also weekly) at Rs 129.55 -- broke 131.8, RSI 48.9, stop 125.0, qty 439
-- **NTPC** (NTPC Ltd., Nifty 50, also weekly) at Rs 322.55 -- broke 338.29, RSI 52.3, stop 316.55, qty 404
 - **BHARATFORG** (Bharat Forge Ltd., Midcap Select, also weekly) at Rs 1,914.4 -- broke 2,045.29, RSI 57.6, stop 1,666.42, qty 9
-- **CIPLA** (Cipla Ltd., Nifty 50, also weekly) at Rs 1,589.5 -- broke 1,480.83, RSI 78.4, stop 1,431.16, qty 40
+- **NTPC** (NTPC Ltd., Nifty 50, also weekly) at Rs 322.55 -- broke 338.29, RSI 52.3, stop 316.55, qty 404
 - **FORCEMOT** (Force Motors Ltd., Smallcap 100) at Rs 25,305.0 -- broke 18,713.21, RSI 78.3, stop 17,387.63, qty 1
 - **INDHOTEL** (Indian Hotels Co. Ltd., Midcap Select, also weekly) at Rs 904.7 -- broke 747.3, RSI 55.3, stop 713.67, qty 59
 - **BEML** (BEML Ltd., Smallcap 100, also weekly) at Rs 2,417.5 -- broke 2,607.0, RSI 61.7, stop 1,735.37, qty 4
+- **CIPLA** (Cipla Ltd., Nifty 50, also weekly) at Rs 1,589.5 -- broke 1,480.83, RSI 78.4, stop 1,431.16, qty 40
 - **GMRAIRPORT** (GMR Airports Ltd., Midcap 50, also weekly) at Rs 93.9 -- broke 93.31, RSI 41.7, stop 89.26, qty 493
 - _...and 126 more -- see the dashboard._
 
-## Armed on daily, within 20% of the trigger (445)
+## Armed on daily, within 20% of the trigger (444)
 Closest to the resistance break first.
 
 - **MSTCLTD** (Microcap 250, also weekly) at Rs 628.7 -- needs 0.01% to clear 628.75 (RSI 47.4)
@@ -70,7 +70,7 @@ Closest to the resistance break first.
 - **HDFCAMC** (Nifty Next 50, also weekly) at Rs 2,700.0 -- needs 0.71% to clear 2,719.04 (RSI 57.4)
 - **SBICARD** (Midcap 100) at Rs 557.85 -- needs 0.71% to clear 561.83 (RSI 45.3)
 - **AXISCADES** (Microcap 250) at Rs 1,805.0 -- needs 0.72% to clear 1,817.93 (RSI 41.6)
-- _...and 415 more within 20%._
+- _...and 414 more within 20%._
 
 _67 more armed on daily sit further than 20% below their resistance._
 
@@ -81,22 +81,22 @@ Divergence confirmed and price has cleared the resistance.
 
 - **AXISBANK** (Axis Bank Ltd., Nifty Bank, also daily) at Rs 1,405.4 -- broke 1,212.53, RSI 58.0, stop 1,133.41, qty 7
 - **MCX** (Multi Commodity Exchange of India Ltd., Midcap Select) at Rs 4,140.5 -- broke 4,178.9, RSI 72.2, stop 2,507.54, qty 2
-- **LT** (Larsen & Toubro Ltd., Nifty 50, also daily) at Rs 4,324.8 -- broke 4,440.0, RSI 64.0, stop 3,552.11, qty 2
 - **KALYANKJIL** (Kalyan Jewellers India Ltd., Midcap 100, also daily) at Rs 725.8 -- broke 790.83, RSI 67.9, stop 475.89, qty 8
+- **LT** (Larsen & Toubro Ltd., Nifty 50, also daily) at Rs 4,324.8 -- broke 4,440.0, RSI 64.0, stop 3,552.11, qty 2
 - **EICHERMOT** (Eicher Motors Ltd., Nifty 50, also daily) at Rs 8,411.0 -- broke 8,525.0, RSI 65.5, stop 6,672.26, qty 1
 - **ANGELONE** (Angel One Ltd., Smallcap 50) at Rs 402.7 -- broke 410.85, RSI 72.2, stop 195.54, qty 12
 - **APOLLOHOSP** (Apollo Hospitals Enterprise Ltd., Nifty 50, also daily) at Rs 9,628.0 -- broke 9,720.0, RSI 68.4, stop 7,258.4, qty 1
 - **PARAS** (Paras Defence and Space Technologies Ltd., Microcap 250, also daily) at Rs 1,487.4 -- broke 1,588.85, RSI 63.2, stop 1,235.0, qty 21
-- **CIPLA** (Cipla Ltd., Nifty 50, also daily) at Rs 1,589.5 -- broke 1,687.53, RSI 70.9, stop 1,277.41, qty 7
 - **INDHOTEL** (Indian Hotels Co. Ltd., Midcap Select, also daily) at Rs 904.7 -- broke 755.7, RSI 71.3, stop 672.16, qty 10
 - **BEML** (BEML Ltd., Smallcap 100, also daily) at Rs 2,417.5 -- broke 2,437.4, RSI 68.6, stop 1,758.93, qty 3
+- **CIPLA** (Cipla Ltd., Nifty 50, also daily) at Rs 1,589.5 -- broke 1,687.53, RSI 70.9, stop 1,277.41, qty 7
 - **MAXHEALTH** (Max Healthcare Institute Ltd., Nifty 50) at Rs 1,142.9 -- broke 1,201.81, RSI 62.6, stop 886.33, qty 8
 - **WOCKPHARMA** (Wockhardt Ltd., Smallcap 50, also daily) at Rs 2,370.4 -- broke 2,391.15, RSI 64.5, stop 1,722.46, qty 3
 - **GREAVESCOT** (Greaves Cotton Ltd., Microcap 250) at Rs 379.35 -- broke 399.7, RSI 79.0, stop 192.02, qty 41
 - **APARINDS** (Apar Industries Ltd., Midcap 100, also daily) at Rs 16,113.0 -- broke 17,157.0, RSI 54.7, stop 13,930.0, qty 1
 - **ENRIN** (Siemens Energy India Ltd., Nifty Next 50) at Rs 3,429.0 -- broke 3,625.0, RSI 56.5, stop 2,895.5, qty 5
-- **CGPOWER** (CG Power and Industrial Solutions Ltd., Nifty Next 50, also daily) at Rs 802.0 -- broke 874.7, RSI 45.5, stop 628.68, qty 11
 - **URBANCO** (Urban Company Ltd., Smallcap 100, also daily) at Rs 206.25 -- broke 207.7, RSI 68.8, stop 122.4, qty 28
+- **CGPOWER** (CG Power and Industrial Solutions Ltd., Nifty Next 50, also daily) at Rs 802.0 -- broke 874.7, RSI 45.5, stop 628.68, qty 11
 - **SOLARINDS** (Solar Industries India Ltd., Nifty Next 50) at Rs 19,990.0 -- broke 20,880.0, RSI 56.8, stop 11,653.06, qty 0
 - **ITCHOTELS** (ITC Hotels Ltd., Midcap 150, also daily) at Rs 199.94 -- broke 213.3, RSI 67.1, stop 145.72, qty 47
 - **RBLBANK** (RBL Bank Ltd., Smallcap 50) at Rs 418.25 -- broke 429.6, RSI 61.1, stop 394.6, qty 57
