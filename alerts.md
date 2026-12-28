@@ -24,7 +24,7 @@ Divergence confirmed and price has cleared the resistance.
 - **BLS** (BLS International Services Ltd., Smallcap 250) at Rs 276.47 -- broke 233.17, RSI 65.3, stop 211.81, qty 93
 - **ITCHOTELS** (ITC Hotels Ltd., Midcap 150) at Rs 195.81 -- broke 186.89, RSI 53.9, stop 178.57, qty 240
 - **KITEX** (Kitex Garments Ltd., Microcap 250) at Rs 167.76 -- broke 174.01, RSI 53.9, stop 118.38, qty 59
-- **RBLBANK** (RBL Bank Ltd., Smallcap 50) at Rs 415.5 -- broke 424.97, RSI 58.3, stop 381.27, qty 67
+- **RBLBANK** (RBL Bank Ltd., Smallcap 50) at Rs 415.5 -- broke 424.97, RSI 58.3, stop 400.79, qty 69
 - **BIOCON** (Biocon Ltd., Midcap 100) at Rs 418.9 -- broke 397.93, RSI 64.7, stop 382.53, qty 129
 - **GRASIM** (Grasim Industries Ltd., Nifty 50, also weekly) at Rs 3,123.4 -- broke 3,221.09, RSI 51.6, stop 3,040.5, qty 24
 - **ABB** (ABB India Ltd., Nifty Next 50, also weekly) at Rs 7,570.0 -- broke 7,854.9, RSI 63.9, stop 7,244.12, qty 6
@@ -37,9 +37,10 @@ Divergence confirmed and price has cleared the resistance.
 - **ENGINERSIN** (Engineers India Ltd., Smallcap 250, also weekly) at Rs 333.65 -- broke 342.8, RSI 65.9, stop 292.36, qty 65
 - _...and 79 more -- see the dashboard._
 
-## Armed on daily, within 20% of the trigger (469)
+## Armed on daily, within 20% of the trigger (471)
 Closest to the resistance break first.
 
+- **POONAWALLA** (Smallcap 50) at Rs 532.2 -- needs 0.02% to clear 532.3 (RSI 59.3)
 - **LOTUSDEV** (Microcap 250) at Rs 221.69 -- needs 0.03% to clear 221.75 (RSI 43.0)
 - **WEWORK** (Microcap 250, also weekly) at Rs 648.15 -- needs 0.03% to clear 648.37 (RSI 37.3)
 - **ULTRACEMCO** (Nifty 50) at Rs 11,797.0 -- needs 0.04% to clear 11,801.8 (RSI 42.5)
@@ -69,12 +70,11 @@ Closest to the resistance break first.
 - **JINDALSTEL** (Nifty Next 50, also weekly) at Rs 1,086.7 -- needs 0.6% to clear 1,093.27 (RSI 42.5)
 - **MARUTI** (Nifty 50, also weekly) at Rs 13,231.0 -- needs 0.61% to clear 13,311.5 (RSI 45.2)
 - **LTFOODS** (Smallcap 250, also weekly) at Rs 410.25 -- needs 0.61% to clear 412.76 (RSI 44.5)
-- **MAPMYINDIA** (Microcap 250, also weekly) at Rs 794.35 -- needs 0.65% to clear 799.51 (RSI 48.5)
-- _...and 439 more within 20%._
+- _...and 441 more within 20%._
 
 _81 more armed on daily sit further than 20% below their resistance._
 
-# Weekly candles — the current weekly candle is still forming, so these can change
+# Weekly candles
 
 ## Triggered on weekly (118)
 Divergence confirmed and price has cleared the resistance.
