@@ -2,7 +2,7 @@
 
 # Daily candles
 
-## Triggered on daily (109)
+## Triggered on daily (110)
 Divergence confirmed and price has cleared the resistance.
 
 - **BSE** (BSE Ltd., Nifty 50) at Rs 4,149.9 -- broke 4,186.57, RSI 53.9, stop 3,660.08, qty 5
@@ -35,9 +35,9 @@ Divergence confirmed and price has cleared the resistance.
 - **PHOENIXLTD** (Phoenix Mills Ltd., Midcap 50) at Rs 2,414.5 -- broke 2,564.7, RSI 65.0, stop 2,145.65, qty 9
 - **DLF** (DLF Ltd., Nifty Next 50) at Rs 788.15 -- broke 814.52, RSI 53.3, stop 776.9, qty 204
 - **TENNIND** (Tenneco Clean Air India Ltd., Smallcap 100) at Rs 522.6 -- broke 572.6, RSI 64.1, stop 413.58, qty 25
-- _...and 79 more -- see the dashboard._
+- _...and 80 more -- see the dashboard._
 
-## Armed on daily, within 20% of the trigger (457)
+## Armed on daily, within 20% of the trigger (455)
 Closest to the resistance break first.
 
 - **NYKAA** (Midcap 50) at Rs 385.6 -- needs 0.04% to clear 385.77 (RSI 61.3)
@@ -70,30 +70,30 @@ Closest to the resistance break first.
 - **DIACABS** (Microcap 250) at Rs 386.2 -- needs 0.87% to clear 389.56 (RSI 47.7)
 - **TATACAP** (Nifty Next 50, also weekly) at Rs 343.85 -- needs 0.89% to clear 346.92 (RSI 55.9)
 - **SUNDARMFIN** (Midcap 150, also weekly) at Rs 4,050.9 -- needs 0.89% to clear 4,087.0 (RSI 41.9)
-- _...and 427 more within 20%._
+- _...and 425 more within 20%._
 
 _98 more armed on daily sit further than 20% below their resistance._
 
-# Weekly candles — the current weekly candle is still forming, so these can change
+# Weekly candles
 
-## Triggered on weekly (118)
+## Triggered on weekly (119)
 Divergence confirmed and price has cleared the resistance.
 
-- **AXISBANK** (Axis Bank Ltd., Nifty Bank, also daily) at Rs 1,401.7 -- broke 1,212.53, RSI 57.4, stop 1,117.56, qty 21
-- **TECHM** (Tech Mahindra Ltd., Nifty 50, also daily) at Rs 918.0 -- broke 854.85, RSI 59.8, stop 707.92, qty 10
+- **AXISBANK** (Axis Bank Ltd., Nifty Bank, also daily) at Rs 1,401.7 -- broke 1,212.53, RSI 57.4, stop 1,134.23, qty 7
+- **TECHM** (Tech Mahindra Ltd., Nifty 50, also daily) at Rs 918.0 -- broke 854.85, RSI 59.8, stop 707.89, qty 10
 - **COFORGE** (Coforge Ltd., Midcap 100) at Rs 2,290.0 -- broke 2,353.0, RSI 67.4, stop 1,681.32, qty 5
 - **PARAS** (Paras Defence and Space Technologies Ltd., Microcap 250, also daily) at Rs 1,481.7 -- broke 1,588.85, RSI 60.1, stop 1,133.2, qty 6
-- **FORCEMOT** (Force Motors Ltd., Smallcap 100) at Rs 27,200.0 -- broke 27,220.0, RSI 79.4, stop 15,797.77, qty 0
-- **TVSMOTOR** (TVS Motor Company Ltd., Nifty Next 50, also daily) at Rs 4,328.1 -- broke 4,484.5, RSI 55.1, stop 3,168.36, qty 2
+- **FORCEMOT** (Force Motors Ltd., Smallcap 100) at Rs 27,200.0 -- broke 28,355.0, RSI 79.4, stop 15,777.51, qty 0
+- **TVSMOTOR** (TVS Motor Company Ltd., Nifty Next 50, also daily) at Rs 4,328.1 -- broke 4,484.5, RSI 55.1, stop 3,166.82, qty 2
 - **INDHOTEL** (Indian Hotels Co. Ltd., Midcap Select, also daily) at Rs 925.3 -- broke 755.7, RSI 70.2, stop 671.2, qty 10
-- **BBOX** (Black Box Ltd., Smallcap 250) at Rs 1,023.4 -- broke 1,103.0, RSI 62.1, stop 682.6, qty 7
-- **CIPLA** (Cipla Ltd., Nifty 50, also daily) at Rs 1,508.3 -- broke 1,687.53, RSI 59.0, stop 1,266.71, qty 8
-- **APOLLOHOSP** (Apollo Hospitals Enterprise Ltd., Nifty 50, also daily) at Rs 9,618.0 -- broke 9,720.0, RSI 66.3, stop 7,263.76, qty 1
+- **BBOX** (Black Box Ltd., Smallcap 250) at Rs 1,023.4 -- broke 1,103.0, RSI 62.1, stop 681.95, qty 7
+- **CIPLA** (Cipla Ltd., Nifty 50, also daily) at Rs 1,508.3 -- broke 1,687.53, RSI 59.0, stop 1,266.61, qty 8
+- **APOLLOHOSP** (Apollo Hospitals Enterprise Ltd., Nifty 50, also daily) at Rs 9,618.0 -- broke 9,720.0, RSI 66.3, stop 7,263.57, qty 1
 - **BLS** (BLS International Services Ltd., Smallcap 250) at Rs 278.2 -- broke 306.42, RSI 60.5, stop 214.05, qty 65
 - **BIOCON** (Biocon Ltd., Midcap 100) at Rs 431.1 -- broke 443.77, RSI 62.4, stop 355.5, qty 78
-- **SOLARINDS** (Solar Industries India Ltd., Nifty Next 50, also daily) at Rs 20,250.0 -- broke 20,880.0, RSI 57.5, stop 11,659.67, qty 0
+- **SOLARINDS** (Solar Industries India Ltd., Nifty Next 50, also daily) at Rs 20,250.0 -- broke 20,880.0, RSI 57.5, stop 19,250.0, qty 1
 - **MAXHEALTH** (Max Healthcare Institute Ltd., Nifty 50) at Rs 1,115.8 -- broke 1,201.81, RSI 58.8, stop 887.2, qty 8
-- **SONACOMS** (Sona BLW Precision Forgings Ltd., Smallcap 50) at Rs 1,034.0 -- broke 1,034.0, RSI 75.5, stop 728.36, qty 16
+- **SONACOMS** (Sona BLW Precision Forgings Ltd., Smallcap 50) at Rs 1,034.0 -- broke 1,037.9, RSI 75.5, stop 728.29, qty 16
 - **PHOENIXLTD** (Phoenix Mills Ltd., Midcap 50) at Rs 2,414.5 -- broke 2,564.7, RSI 69.0, stop 1,734.07, qty 4
 - **DLF** (DLF Ltd., Nifty Next 50) at Rs 788.15 -- broke 786.5, RSI 65.4, stop 602.23, qty 20
 - **TENNIND** (Tenneco Clean Air India Ltd., Smallcap 100) at Rs 522.6 -- broke 602.0, RSI 55.1, stop 441.7, qty 32
@@ -102,16 +102,16 @@ Divergence confirmed and price has cleared the resistance.
 - **FLUOROCHEM** (Gujarat Fluorochemicals Ltd., Midcap 150) at Rs 5,527.1 -- broke 5,750.0, RSI 69.5, stop 4,000.47, qty 1
 - **UNOMINDA** (UNO Minda Ltd., Midcap 150, also daily) at Rs 1,420.0 -- broke 1,475.7, RSI 61.4, stop 985.92, qty 6
 - **INOXINDIA** (INOX India Ltd., Smallcap 250) at Rs 2,658.8 -- broke 2,783.9, RSI 76.6, stop 1,806.0, qty 4
-- **GOKEX** (Gokaldas Exports Ltd., Microcap 250) at Rs 940.1 -- broke 1,006.13, RSI 67.6, stop 603.77, qty 6
-- **AEGISLOG** (Aegis Logistics Ltd., Smallcap 50) at Rs 1,660.6 -- broke 1,668.0, RSI 70.1, stop 1,080.2, qty 4
+- **GOKEX** (Gokaldas Exports Ltd., Microcap 250) at Rs 940.1 -- broke 1,006.13, RSI 67.6, stop 603.69, qty 6
+- **AEGISLOG** (Aegis Logistics Ltd., Smallcap 50) at Rs 1,660.6 -- broke 1,684.7, RSI 70.1, stop 1,080.2, qty 4
 - **ASTRAMICRO** (Astra Microwave Products Ltd., Microcap 250) at Rs 1,870.7 -- broke 1,960.0, RSI 65.9, stop 1,470.8, qty 5
 - **360ONE** (360 ONE WAM Ltd., Midcap 100) at Rs 1,285.0 -- broke 1,318.0, RSI 64.2, stop 947.53, qty 6
 - **MANKIND** (Mankind Pharma Ltd., Midcap 50, also daily) at Rs 2,846.5 -- broke 2,874.0, RSI 68.3, stop 2,163.57, qty 3
 - **ENDURANCE** (Endurance Technologies Ltd., Midcap 150) at Rs 3,148.6 -- broke 3,175.0, RSI 66.9, stop 2,093.49, qty 2
 - **KFINTECH** (Kfin Technologies Ltd., Smallcap 50, also daily) at Rs 995.0 -- broke 1,008.78, RSI 56.6, stop 767.76, qty 8
-- _...and 88 more -- see the dashboard._
+- _...and 89 more -- see the dashboard._
 
-## Armed on weekly, within 20% of the trigger (362)
+## Armed on weekly, within 20% of the trigger (360)
 Closest to the resistance break first.
 
 - **NTPC** (Nifty 50, also daily) at Rs 316.0 -- needs 0.02% to clear 316.05 (RSI 41.4)
@@ -144,9 +144,9 @@ Closest to the resistance break first.
 - **TIMETECHNO** (Microcap 250, also daily) at Rs 202.47 -- needs 0.9% to clear 204.3 (RSI 58.5)
 - **GODREJIND** (Midcap 150, also daily) at Rs 1,031.6 -- needs 0.91% to clear 1,040.95 (RSI 46.2)
 - **JIOFIN** (Nifty 50) at Rs 199.89 -- needs 0.96% to clear 201.8 (RSI 33.2)
-- _...and 332 more within 20%._
+- _...and 330 more within 20%._
 
-_151 more armed on weekly sit further than 20% below their resistance._
+_152 more armed on weekly sit further than 20% below their resistance._
 
 
 _No data for: BAGMANE, DUMMYINXGN_
